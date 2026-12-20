@@ -18,6 +18,9 @@ dist/
 .DS_Store
 Thumbs.db
 
+# Kullanılan Referanslar
+ref/
+
 # IDE
 .vscode/
 .idea/
